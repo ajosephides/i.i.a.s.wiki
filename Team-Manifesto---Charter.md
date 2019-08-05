@@ -10,7 +10,7 @@
 - Retro every other day (at end of each sprint) at 1730
 
 ## Management
-- Will use [Trello](insert link here)as a project management tool
+- Will use [Trello](https://trello.com/b/jJ5FZk5P/it-is-always-soup)as a project management tool
 - Planning every other day and structure Kanban style
 - Will not use story points
 - Pairing encouraged but not enforced. Case by task basis
