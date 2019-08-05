@@ -1,6 +1,6 @@
-* It Is Always Soup Wiki!
+# It Is Always Soup Wiki!
 
-** Introduction
+## Introduction
 This wiki page will document the progress of It Is Always Soup - a team and app name - from our final group project from Makers. 
 The product itself is a tool for a user to get recipe ideas from the leftovers in their fridge.
 
