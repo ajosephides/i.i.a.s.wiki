@@ -19,7 +19,7 @@ This wiki will contain information about how we arrived on our product, chronicl
 ## The Wiki
 * [Team Manifesto / Charter](https://github.com/ajosephides/i.i.a.s/wiki/Team-Manifesto---Charter)
 * [Ideation Session](https://github.com/ajosephides/i.i.a.s/wiki/Ideation-and-decision)
-* [Daily Learning]()
+* [Daily Learning](https://github.com/ajosephides/i.i.a.s/wiki/Daily-Learnings)
 * [Retros](https://github.com/ajosephides/i.i.a.s/wiki/Retros)
 
 
