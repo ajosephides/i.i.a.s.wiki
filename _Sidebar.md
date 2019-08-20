@@ -1,1 +1,9 @@
 ## Daily Learnings
+* [Day 1](link)
+* [Day 2](link)
+* [Day 3](link)
+* [Day 4](link)
+* [Day 5](link)
+* [Day 6](link)
+* [Day 7](link)
+* [Day 8](link)
